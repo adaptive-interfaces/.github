@@ -1,7 +1,9 @@
 # .github
 
+Archived December 2026. No longer maintained.
+
 [![Version](https://img.shields.io/badge/version-v0.2.2-blue)](https://github.com/adaptive-interfaces/.github/releases)
-[![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](https://opensource.org/license/MIT)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![CI](https://github.com/adaptive-interfaces/.github/actions/workflows/ci-org.yml/badge.svg?branch=main)](https://github.com/adaptive-interfaces/.github/actions/workflows/ci-org.yml)
 [![Markdown Lint](https://github.com/adaptive-interfaces/.github/actions/workflows/md-lint.yml/badge.svg?branch=main)](https://github.com/adaptive-interfaces/.github/actions/workflows/md-lint.yml)
 [![Check Links](https://github.com/adaptive-interfaces/.github/actions/workflows/links.yml/badge.svg?branch=main)](https://github.com/adaptive-interfaces/.github/actions/workflows/links.yml)
@@ -35,14 +37,6 @@ Each repository in the `adaptive-interfaces` organization includes a
 | [adaptive-tool-discovery](https://github.com/adaptive-interfaces/adaptive-tool-discovery)                       | Domain skill       | Learn and map the capabilities of an external tool set                          |
 | [adaptive-onboarding](https://github.com/adaptive-interfaces/adaptive-onboarding)                               | Domain skill       | Build team-member-level context for a specific codebase or project              |
 | [adaptive-skill-lab](https://github.com/adaptive-interfaces/adaptive-skill-lab)                                 | Lab                | Incubator for developing, testing, and refining skills                          |
-
-## Developer
-
-Before pushing changes, please verify against the local `.markdownlint.json`:
-
-```shell
-npx markdownlint-cli2 --fix "**/*.md" "!**/.venv/**"
-```
 
 ## Organization Checks
 
@@ -92,9 +86,13 @@ code .
 ### In a VS Code terminal
 
 ```shell
+# reset uv cache only after suspected cache corruption or strange dependency errors
+# uv cache clean
+
 uv self update
-uv python pin 3.14
-uv sync --extra dev --extra docs --upgrade
+uv python pin 3.15
+uv sync --upgrade
+
 uvx pre-commit install
 
 git add -A
@@ -132,8 +130,4 @@ WHY: Keep decision rationale close to code and configuration.
 
 ## License
 
-[MIT](./LICENSE)
-
-<!--
-WHY: Provide terms of reuse and limits of liability.
--->
+MIT 2026 [Adaptive Interfaces](https://github.com/adaptive-interfaces)

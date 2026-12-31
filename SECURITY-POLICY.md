@@ -26,7 +26,8 @@ Please report security concerns privately using **GitHub's Private Vulnerability
 
 This ensures the issue is not publicly visible while it is being reviewed.
 
-If the repository does not support this feature, you may also open a confidential GitHub Security Advisory draft.
+If the repository does not support this feature,
+you may also open a confidential GitHub Security Advisory draft.
 
 ## Response Expectations
 

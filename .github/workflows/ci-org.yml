@@ -98,7 +98,7 @@ jobs:
         # OBS: Skipped if [tool.pyright] is not present in pyproject.toml.
         run: |
           if grep -q "\[tool\.pyright\]" pyproject.toml; then
-            uv run pyright
+            uv run python -m pyright
           else
             echo "No pyright config found; skipping type check."
           fi
@@ -120,7 +120,7 @@ jobs:
         # OBS: Skipped if no test files found under tests/.
         run: |
           if [ -d "tests" ] && [ -n "$(find tests -name 'test_*.py' -o -name '*_test.py' 2>/dev/null)" ]; then
-            uv run pytest --cov-report=xml
+            uv run python -m pytest --cov-report=xml
           else
             echo "No tests found; skipping pytest."
             echo "## No Tests Found" >> "$GITHUB_STEP_SUMMARY"

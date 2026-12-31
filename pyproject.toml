@@ -7,7 +7,7 @@
 [project]
 name = "adaptive-interfaces-github" # Package distribution name (lowercase and dashes).
 readme = "README.md"
-requires-python = ">=3.14"
+requires-python = ">=3.15"
 version = "0.1.0"
 
 dependencies = [
@@ -15,7 +15,7 @@ dependencies = [
     "rich", # WHY: Rich library for enhanced console output and logging.
 ]
 
-[project.optional-dependencies]
+[dependency-groups]
 # WHY: Optional dependency groups keep the core install clean and focused.
 dev = [
     # REQ.DEV.DEPS: External packages used for linting, testing, type checking, etc.

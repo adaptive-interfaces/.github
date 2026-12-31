@@ -292,6 +292,9 @@ def render_markdown(reports: list[RepoReport]) -> str:
     lines: list[str] = []
     lines.append("# adaptive-interfaces org health")
     lines.append("")
+    lines.append("<!-- markdownlint-disable MD033 -->")
+    lines.append("<!-- WHY: inline HTML used for status -->")
+    lines.append("")
     lines.append("| " + " | ".join(headers) + " |")
     lines.append("| " + " | ".join(["---"] * len(headers)) + " |")
 
@@ -338,6 +341,8 @@ def render_markdown(reports: list[RepoReport]) -> str:
     total = sum(1 for r in reports if not r.archived)
     clean = sum(1 for r in reports if not r.archived and not r.issues)
 
+    lines.append("")
+    lines.append("<!-- markdownlint-enable MD033 -->")
     lines.append("")
     lines.append(f"## {clean}/{total} repos clean")
     lines.append("")

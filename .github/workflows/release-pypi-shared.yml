@@ -116,7 +116,7 @@ jobs:
         run: uvx validate-pyproject
 
       - name: C5) Pyright (type check)
-        run: uv run pyright
+        run: uv run python -m pyright
 
       - name: C6) Deptry (dependency check)
         run: uvx deptry .

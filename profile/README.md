@@ -1,6 +1,8 @@
 # Adaptive Interfaces
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/license/MIT)
+Archived December 2026. No longer maintained.
+
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 Adaptive Interfaces is an open framework
 for designing how intelligent systems
@@ -15,8 +17,7 @@ intent are exchanged between:
 - AI systems and tools (APIs, CLIs, services)
 - AI systems and other AI systems
 
-The research question is: 
-
+The research question is:
 
 ><mark>If you give an agent the right onboarding artifacts,
 >can it produce a complex codebase that a real team can read, extend, and maintain,
